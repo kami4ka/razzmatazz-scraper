@@ -34,7 +34,7 @@ async function loadAllEvents() {
     await delay(500);
     return document.documentElement.outerHTML;
 }
-loadAllEvents();
+await loadAllEvents();
 """
 
 # Spanish month abbreviations to month numbers
